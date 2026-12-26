@@ -1,0 +1,22 @@
+.DS_Store
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcresult
+*.ipa
+*.xcarchive
+
+# Local builds and signing
+/*.zip
+*.app/
+*.dSYM/
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.p8
+*.local.xcconfig
+__pycache__/
+
+# Personal library exports
+*.versobooks

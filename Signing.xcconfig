@@ -1,0 +1,2 @@
+// Optional local settings for signing on a physical device. Keep team IDs out of Git.
+#include? "Signing.local.xcconfig"
